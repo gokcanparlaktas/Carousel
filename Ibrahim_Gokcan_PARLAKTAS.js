@@ -118,7 +118,7 @@
         max-width: 1296px;
         width: 100%;
         margin: auto;
-        overflow-x: hidden;
+        overflow-x: auto;
         overflow-y: visible;
         padding-left: 15px;
         padding-right: 15px;
@@ -540,3 +540,4 @@
 
   init();
 })();
+
